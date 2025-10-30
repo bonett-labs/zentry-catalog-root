@@ -1,0 +1,36 @@
+# ============================================
+# CATALOG ROOT - ZENTRY
+# Arquivo raiz que aponta para todas as entidades do catálogo
+# ============================================
+
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: innovatech-catalog-root
+  title: InnovaTech Catalog Root
+  description: Ponto de entrada principal para o catálogo do Backstage da InnovaTech
+  annotations:
+    backstage.io/managed-by-location: url:https://gitlab.com/innovatech/backstage-catalog/blob/main/catalog-info.yaml
+spec:
+  type: url
+  targets:
+    # Estrutura Organizacional (Groups)
+    - https://gitlab.com/innovatech/backstage-catalog/blob/main/groups/organizational-structure.yaml
+    
+    # Domínios de Negócio
+    - https://gitlab.com/innovatech/backstage-catalog/blob/main/domains/all-domains.yaml
+    
+    # Sistemas
+    - https://gitlab.com/innovatech/backstage-catalog/blob/main/systems/all-systems.yaml
+    
+    # Componentes (Services/Apps)
+    - https://gitlab.com/innovatech/backstage-catalog/blob/main/components/all-components.yaml
+    
+    # Resources (Infraestrutura)
+    - https://gitlab.com/innovatech/backstage-catalog/blob/main/resources/all-resources.yaml
+    
+    # Templates
+    - https://gitlab.com/innovatech/backstage-catalog/blob/main/templates/locations.yaml
+    
+    # Tech Radar
+    - https://gitlab.com/innovatech/backstage-catalog/blob/main/tech-radar/tech-radar.json
